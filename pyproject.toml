@@ -43,7 +43,7 @@ dependencies = [
 [project.optional-dependencies]
 grib = [
     "cfgrib>=0.9.10",
-    "eccodes>=1.6.0",
+    "eccodes>=2.47.0",
 ]
 s3 = [
     "s3fs>=2026.1.0",
